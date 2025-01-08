@@ -4,7 +4,7 @@
 Les3C est une application destinée à...
 
 ## Table des matières
-### Guide Utilisateur
+### [Guide Utilisateur](https://github.com/YohanJan/GL02_Les3C_Forked/wiki/Guide-de-d%C3%A9marrage-utilisateur)
 Découvrez comment utiliser Les3C et exploiter toutes ses fonctionnalités.
 
 ### Guide Développeur
